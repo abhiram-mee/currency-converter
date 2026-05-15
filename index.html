@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>currency convertor</title>
+    <link href="style.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="container">
+    <h1>Currency converter</h1>
+    <form>
+    <div class="amount"><p> Enter amount</p>
+    <input value="100" type="text"></div>
+    <div class="dropdown">
+        <div class="from">
+            <p>From</p>
+            <div class="select-container">
+                <img src="https://flagsapi.com/US/flat/64.png">
+                <select name="from">
+                    <!-- <option value="usd">USD</option>
+                    <option value="inr">INR</option>
+                    <option value="eur">EUR</option>
+                    <option value="aud">AUD</option> -->
+                </select>
+                
+            </div>
+        </div>
+        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+        <div class="to">
+            <p>To</p>
+            <div class="select-container">
+                <img src="https://flagsapi.com/IN/flat/64.png">
+                <select name="to">
+                    <!-- <option value="usd">USD</option>
+                    <option value="inr" selected>INR</option>
+                    <option value="eur">EUR</option>
+                    <option value="aud">AUD</option> -->
+                </select>
+                
+            </div>
+        </div>
+        <div class="msg"><P>1 USD = 80INR</P> </div>
+      <button type="button">ENTER HERE TO EXCHANGE</button>
+        </div>
+    </div>
+    </form>
+</div>
+<script src="code.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
